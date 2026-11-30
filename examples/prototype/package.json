@@ -37,8 +37,8 @@
     "next": "16.4.6",
     "playwright": "^1.65.1",
     "react-pdf": "11.1.0",
-    "react-window": "2.5.3",
+    "react-window": "2.5.4",
     "vite": "^8.4.0",
-    "webpack": "5.112.2"
+    "webpack": "5.113.0"
   }
 }
